@@ -1,1 +1,1 @@
-# 图片解码
+![](http://jellygd.github.io/uploads/wechat-qcode.png)
